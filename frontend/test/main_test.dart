@@ -1,6 +1,7 @@
 import 'package:dictionarylib/entry_types.dart';
 import 'package:dictionarylib/globals.dart';
-import 'package:flutter/material.dart';
+import 'package:dictionarylib/theme.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:slsl_dictionary/entries_types.dart';
 import 'package:slsl_dictionary/root.dart';
 import 'package:dolphinsr/dolphinsr.dart';
@@ -42,6 +43,7 @@ void main() async {
   testWidgets('Pump app test', (WidgetTester tester) async {
     // Build our app and trigger a frame.
     await tester.pumpWidget(const RootApp(startingLocale: Locale("en")));
+    await tester.runAsync(themeFontsLoaded);
     print("Pump successful!");
   });
 

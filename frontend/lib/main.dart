@@ -1,6 +1,6 @@
 import 'package:dictionarylib/dictionarylib.dart';
 import 'package:flutter/foundation.dart' show kDebugMode;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:slsl_dictionary/common.dart';
 import 'package:slsl_dictionary/entries_loader.dart';
 import 'package:intl/intl_standalone.dart';

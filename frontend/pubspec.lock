@@ -258,13 +258,13 @@ packages:
     source: hosted
     version: "2.0.0"
   cupertino_ui:
-    dependency: transitive
+    dependency: "direct main"
     description:
       name: cupertino_ui
-      sha256: a47c4e7c66fd7444a063a602597fceb238f705c3f6b1322bc0053d0a2638ee6e
+      sha256: "369e39a1c5c030a6212589c3da1809920b1c2cfade7b02aade7695bfa4b88c3a"
       url: "https://pub.dev"
     source: hosted
-    version: "1.1.4"
+    version: "1.1.6"
   dart_style:
     dependency: transitive
     description:
@@ -309,17 +309,17 @@ packages:
     dependency: "direct main"
     description:
       path: "."
-      ref: "68b6ded17e67eee514705ea6efa0053217f3d4de"
-      resolved-ref: "68b6ded17e67eee514705ea6efa0053217f3d4de"
+      ref: "2e6a3e876fe88d46fdbc79735bfe77f49c24d1fc"
+      resolved-ref: "2e6a3e876fe88d46fdbc79735bfe77f49c24d1fc"
       url: "https://github.com/banool/dictionarylib.git"
     source: git
-    version: "0.4.36"
+    version: "0.4.37"
   dictionarylib_test_support:
     dependency: "direct dev"
     description:
       path: dictionarylib_test_support
-      ref: "68b6ded17e67eee514705ea6efa0053217f3d4de"
-      resolved-ref: "68b6ded17e67eee514705ea6efa0053217f3d4de"
+      ref: "2e6a3e876fe88d46fdbc79735bfe77f49c24d1fc"
+      resolved-ref: "2e6a3e876fe88d46fdbc79735bfe77f49c24d1fc"
       url: "https://github.com/banool/dictionarylib.git"
     source: git
     version: "0.0.1"
@@ -541,10 +541,10 @@ packages:
     dependency: transitive
     description:
       name: google_fonts
-      sha256: e3cb3ee6b47fd2472c23de6da5744796a4da195137759ddb3fbcc9467b7b3c7d
+      sha256: fdbbfbbb1a62f376ab29fa9627561d389751fb984da0b630ce3326e272911c8a
       url: "https://pub.dev"
     source: hosted
-    version: "8.2.1"
+    version: "9.0.0"
   google_identity_services_web:
     dependency: transitive
     description:
@@ -751,6 +751,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "6.1.0"
+  listen:
+    dependency: transitive
+    description:
+      name: listen
+      sha256: "47501a08016a43fcad79252439d723f50f14f88fa7bfd8a177e0a417e5c9e1f2"
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.0.1"
   logging:
     dependency: transitive
     description:
@@ -792,13 +800,13 @@ packages:
     source: hosted
     version: "0.13.0"
   material_ui:
-    dependency: transitive
+    dependency: "direct main"
     description:
       name: material_ui
-      sha256: e4031746f96c8316864d9b92bce375f1320a36ed56e166307e1e1bda9d90b4ab
+      sha256: "474c135fd46b56ff1d35ca982155e8863d28fbc6464d1192acf4ee53a738680e"
       url: "https://pub.dev"
     source: hosted
-    version: "1.8.0"
+    version: "1.11.0"
   media_kit:
     dependency: "direct main"
     description:
@@ -1344,10 +1352,10 @@ packages:
     dependency: transitive
     description:
       name: test_api
-      sha256: "2a122cbe059f8b610d3a5415f42e255b6c17b1f21eee1d960f31080237fb4f11"
+      sha256: "0a10344e901e5b2e63819567951cb6a06673ed6b84f40462188ff5a0c41f371f"
       url: "https://pub.dev"
     source: hosted
-    version: "0.7.12"
+    version: "0.7.14"
   typed_data:
     dependency: transitive
     description:
@@ -1605,5 +1613,5 @@ packages:
     source: hosted
     version: "3.1.4"
 sdks:
-  dart: ">=3.13.0 <4.0.0"
-  flutter: ">=3.47.0"
+  dart: ">=3.14.0 <4.0.0"
+  flutter: ">=3.50.0"

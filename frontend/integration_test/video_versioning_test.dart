@@ -4,7 +4,7 @@ import 'package:dictionarylib/globals.dart';
 import 'package:dictionarylib/page_word.dart';
 import 'package:dictionarylib/saved_video.dart';
 import 'package:dictionarylib/theme.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
 import 'package:media_kit/media_kit.dart';
@@ -13,6 +13,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:slsl_dictionary/entries_types.dart';
 
 import 'package:dictionarylib_test_support/helpers.dart';
+import 'package:dictionarylib/material_ui_setup.dart';
 
 // End-to-end coverage for per-video versioning (the status pill + source sheet
 // on the entry page). It pumps the real shared EntryPage with a synthetic
@@ -106,7 +107,7 @@ Future<void> _init() async {
 
 Widget _app(MyEntry entry, {SavedVideo? focusVideo}) => MaterialApp(
   locale: const Locale("en"),
-  localizationsDelegates: DictLibLocalizations.localizationsDelegates,
+  localizationsDelegates: dictLibLocalizationsDelegates,
   supportedLocales: DictLibLocalizations.supportedLocales,
   theme: buildAppTheme(
     variant: AppThemeVariant.hearth,

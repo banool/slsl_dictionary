@@ -1,6 +1,6 @@
 import 'package:dictionarylib/dictionarylib.dart' show DictLibLocalizations;
 import 'package:dictionarylib/root_app.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'common.dart';
 import 'flashcards_landing_page.dart';

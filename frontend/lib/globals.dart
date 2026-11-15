@@ -1,6 +1,6 @@
 import 'package:dictionarylib/entry_types.dart';
 import 'package:dictionarylib/globals.dart';
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 
 Map<String, Entry> keyedByTamilEntriesGlobal = {};
 Map<String, Entry> keyedBySinhalaEntriesGlobal = {};

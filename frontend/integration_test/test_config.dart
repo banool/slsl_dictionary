@@ -9,6 +9,7 @@ import 'package:slsl_dictionary/root.dart';
 final DictAppTestConfig appTestConfig = DictAppTestConfig(
   setup: () => setup(),
   buildApp: (locale) => RootApp(startingLocale: locale),
+  bootstrapConfig: bootstrapConfig,
   navigateToEntryPage: app.navigateToEntryPage,
   // SLSL doesn't filter the flashcard pool by region, so there's nothing to
   // seed or clear.

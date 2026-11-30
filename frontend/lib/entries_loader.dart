@@ -22,6 +22,22 @@ String buildUrl(String path) {
   return "$DATA_URL_PREFIX_CDN/$path";
 }
 
+/// Parses the dictionary dump into entries.
+///
+/// Top-level and working from its argument alone, because the app runs it on
+/// a background isolate (see EntryLoader.backgroundEntriesParser), where every
+/// global is a fresh, unset copy: nothing here may read sharedPreferences,
+/// mediaBaseUrls or any other global. Media stays as the filenames in the
+/// dump; they are resolved against mediaBaseUrls when a video is opened.
+Set<Entry> parseEntriesData(String data) {
+  dynamic entriesJson = json.decode(data);
+  Set<Entry> entries = {};
+  for (dynamic entryData in entriesJson["data"]) {
+    entries.add(MyEntry.fromJson(entryData));
+  }
+  return entries;
+}
+
 class MyEntryLoader extends EntryLoader {
   final Uri dumpFileUrl;
 
@@ -107,15 +123,10 @@ class MyEntryLoader extends EntryLoader {
   }
 
   @override
-  Set<Entry> loadEntriesInner(String data) {
-    dynamic entriesJson = json.decode(data);
-    Set<Entry> entries = {};
-    for (dynamic entryData in entriesJson["data"]) {
-      entries.add(MyEntry.fromJson(entryData));
-    }
-    printAndLog("Loaded ${entries.length} entries");
-    return entries;
-  }
+  Set<Entry> loadEntriesInner(String data) => parseEntriesData(data);
+
+  @override
+  EntriesParser get backgroundEntriesParser => parseEntriesData;
 
   @override
   setEntriesGlobal(Set<Entry> entries) {

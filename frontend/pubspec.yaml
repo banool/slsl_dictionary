@@ -3,7 +3,7 @@ description: Free video dictionary for Sri Lankan Sign Language
 
 publish_to: 'none'
 
-version: 2.3.9+339
+version: 2.3.10+340
 
 environment:
   sdk: '>=3.14.0 <4.0.0'
